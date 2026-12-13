@@ -35,3 +35,6 @@ How to Run
 
 Author
 Roshan Kumar pandit
+
+Project Status
+Completed – Version 1.0
